@@ -1199,21 +1199,241 @@
 
     .partner-link:hover { background: #163d35; transform: translateY(-1px); }
 
-    .partners-dots {
+    /* CONTACT */
+    .contact-section { background: #f0ece3; padding: 5rem 5%; }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-radius: 24px;
+      overflow: hidden;
+      max-width: 1100px;
+      margin: 0 auto;
+      min-height: 580px;
+    }
+
+    .contact-form-side {
+      background: #f5f1e8;
+      padding: 2.75rem;
       display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 2rem;
+      flex-direction: column;
     }
 
-    .partners-dots span {
-      width: 8px; height: 8px;
+    .contact-form-side h2 {
+      font-size: clamp(1.9rem, 3vw, 2.6rem);
+      font-weight: 700;
+      color: #1C4B42;
+      letter-spacing: -0.03em;
+      margin: 1rem 0 0.6rem;
+    }
+
+    .contact-form-side > p {
+      font-size: 0.875rem;
+      color: var(--gray-600);
+      line-height: 1.65;
+      margin-bottom: 1.75rem;
+    }
+
+    .cf-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .cf-group { display: flex; flex-direction: column; gap: 0.35rem; }
+    .cf-full { margin-bottom: 1.1rem; }
+
+    .cf-group label {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--black);
+    }
+
+    .cf-group input,
+    .cf-group textarea {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      color: var(--black);
+      background: var(--white);
+      border: 1.5px solid transparent;
+      border-radius: 10px;
+      padding: 0.7rem 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+
+    .cf-group input:focus,
+    .cf-group textarea:focus { border-color: #1C4B42; }
+    .cf-group textarea { resize: vertical; min-height: 100px; }
+
+    .cf-submit {
+      background: var(--green);
+      color: var(--black);
+      border: none;
+      padding: 0.875rem 1.75rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      align-self: flex-start;
+      margin-top: 0.25rem;
+      transition: background 0.22s, color 0.22s, transform 0.2s;
+    }
+
+    .cf-submit:hover { background: #1C4B42; color: var(--green); transform: translateY(-1px); }
+
+    .contact-photo-side { position: relative; overflow: hidden; }
+
+    .contact-photo-side img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .contact-phone-badge {
+      position: absolute;
+      bottom: 1.5rem; left: 1.5rem; right: 1.5rem;
+      background: rgba(250, 246, 238, 0.96);
+      backdrop-filter: blur(12px);
+      border-radius: 14px;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .contact-phone-icon {
+      width: 38px; height: 38px;
       border-radius: 50%;
-      display: inline-block;
+      background: var(--green);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
     }
 
-    .dot-active  { background: #1C4B42; }
-    .dot-inactive { background: var(--gray-200); }
+    .contact-phone-icon svg { width: 16px; height: 16px; fill: var(--black); }
+
+    .contact-phone-badge p { font-size: 0.8rem; color: #1C4B42; line-height: 1.55; }
+    .contact-phone-badge a { color: #1C4B42; font-weight: 700; text-decoration: underline; }
+
+    /* FOOTER */
+    .site-footer { background: #1C4B42; padding: 4rem 5% 0; }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+    }
+
+    .footer-brand-logo { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; margin-bottom: 1.5rem; }
+
+    .footer-brand-logo .logo-mark { width: 36px; height: 36px; }
+
+    .footer-brand-logo .logo-text { color: var(--white); font-size: 1.05rem; }
+
+    .footer-info { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.75rem; }
+
+    .footer-info p,
+    .footer-info a {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.65;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-info a:hover { color: var(--green); }
+
+    .footer-cta-row { display: flex; align-items: center; gap: 0.6rem; }
+
+    .footer-cta-btn {
+      background: var(--green);
+      color: var(--black);
+      padding: 0.55rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.22s;
+    }
+
+    .footer-cta-btn:hover { background: var(--green-light); }
+
+    .footer-cta-icon {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--green);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--green);
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .footer-cta-icon:hover { background: var(--green); color: var(--black); }
+
+    .footer-col h4 {
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.38);
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+
+    .footer-col a {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.72);
+      text-decoration: none;
+      font-weight: 400;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover { color: var(--green); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 1.35rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .footer-copy { font-size: 0.75rem; color: rgba(255,255,255,0.38); }
+
+    .footer-legal { display: flex; gap: 1.5rem; }
+
+    .footer-legal a {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .footer-legal a:hover { color: var(--white); }
+
+    .footer-social { display: flex; gap: 0.75rem; align-items: center; }
+
+    .footer-social a {
+      width: 30px; height: 30px;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-social a:hover { color: var(--green); }
+    .footer-social svg { width: 17px; height: 17px; fill: currentColor; }
 
     /* VALUES */
     .values { background: var(--black); color: var(--white); }
@@ -1524,6 +1744,18 @@
     @media (max-width: 480px) {
       section { padding: 4rem 5%; }
       .team-grid { grid-template-columns: 1fr; }
+      .cf-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .contact-card { grid-template-columns: 1fr; }
+      .contact-photo-side { min-height: 300px; }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 1rem; }
+    }
+
+    @media (max-width: 480px) {
+      .footer-inner { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -1870,12 +2102,136 @@
       </div>
 
     </div>
-    <div class="partners-dots">
-      <span class="dot-active"></span>
-      <span class="dot-inactive"></span>
-      <span class="dot-inactive"></span>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-card">
+
+      <!-- Left: form -->
+      <div class="contact-form-side">
+        <span class="svc-pill">Schedule Consultation</span>
+        <h2>Let's Connect</h2>
+        <p>Reach out to our team for tailored solutions and expert guidance built around your business goals.</p>
+        <form onsubmit="handleSubmit(event)">
+          <div class="cf-row">
+            <div class="cf-group">
+              <label>Your name</label>
+              <input type="text" placeholder="e.g. John Smith" required />
+            </div>
+            <div class="cf-group">
+              <label>Email address</label>
+              <input type="email" placeholder="e.g. john@email.com" required />
+            </div>
+          </div>
+          <div class="cf-row">
+            <div class="cf-group">
+              <label>Phone number</label>
+              <input type="tel" placeholder="e.g. +27 11 000 0000" />
+            </div>
+            <div class="cf-group">
+              <label>Company name</label>
+              <input type="text" placeholder="e.g. Acme Ltd" />
+            </div>
+          </div>
+          <div class="cf-group cf-full">
+            <label>Your message</label>
+            <textarea placeholder="Type here ..."></textarea>
+          </div>
+          <button type="submit" class="cf-submit">Schedule a Free Consultation</button>
+        </form>
+      </div>
+
+      <!-- Right: photo + phone badge -->
+      <div class="contact-photo-side">
+        <img src="https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&w=800&q=80" alt="Contact Hlabanisa Group" />
+        <div class="contact-phone-badge">
+          <div class="contact-phone-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <p>Call us at <a href="tel:+27110000000">+27 11 000 0000</a> or fill out our form and we'll get back to you within one business day.</p>
+        </div>
+      </div>
+
     </div>
   </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <!-- Brand column -->
+      <div>
+        <a href="https://hlabanisa.co.za" class="footer-brand-logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <span class="logo-text">Hlabanisa Group</span>
+        </a>
+        <div class="footer-info">
+          <p>123 Sandton Drive,<br>Sandton, Johannesburg, 2196</p>
+          <a href="mailto:info@hlabanisa.co.za">info@hlabanisa.co.za</a>
+          <a href="tel:+27110000000">+27 11 000 0000</a>
+        </div>
+        <div class="footer-cta-row">
+          <a href="#contact" class="footer-cta-btn">Contact Us</a>
+          <a href="#contact" class="footer-cta-icon">&#8599;</a>
+        </div>
+      </div>
+
+      <!-- Industries -->
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="#industries">Corporate Services</a></li>
+          <li><a href="#industries">Public &amp; Community Organisations</a></li>
+          <li><a href="#industries">SMEs &amp; Growth Business</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Customer Experience</a></li>
+          <li><a href="#services">Risk &amp; Protection</a></li>
+          <li><a href="#services">IT &amp; Cyber Risk Training</a></li>
+          <li><a href="#services">Supplies</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#core-areas">Core Areas</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#partners">Partners</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2025 Hlabanisa Group. All Rights Reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div class="footer-social">
+        <!-- X / Twitter -->
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.91-5.622Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <!-- LinkedIn -->
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <!-- Facebook -->
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      </div>
+    </div>
+  </footer>
 
   <script>
     // Industries switcher
@@ -1943,13 +2299,16 @@
     // Form submit
     function handleSubmit(e) {
       e.preventDefault();
-      const btn = e.target.querySelector('.form-submit');
+      const btn = e.target.querySelector('button[type="submit"]');
+      const original = btn.textContent;
       btn.textContent = 'Message Sent ✓';
-      btn.style.background = '#262626';
+      btn.style.background = '#1C4B42';
+      btn.style.color = '#B4E717';
       btn.disabled = true;
       setTimeout(() => {
-        btn.textContent = 'Send Message →';
+        btn.textContent = original;
         btn.style.background = '';
+        btn.style.color = '';
         btn.disabled = false;
         e.target.reset();
       }, 3000);
